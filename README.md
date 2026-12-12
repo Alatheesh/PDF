@@ -1,1 +1,7 @@
-# PDF
+# PDF Studio — Android starter
+
+No Android Studio needed. Create a GitHub repository, upload the extracted project including the hidden `.github/workflows/build.yml` file, then open Actions > Build Android APK > latest run > Artifacts > PDFStudio-APK. Extract the artifact and install app-debug.apk on your phone. Allow installation from your chosen file manager only if prompted. This is a debug APK for testing, not a Play Store release.
+
+If browser upload omits hidden folders, create `.github/workflows/build.yml` separately using Add file > Create new file and paste the workflow from this ZIP.
+
+This source is uncompiled and untested in the authoring environment. Java/native Android views were chosen to keep dependencies simple. PDFBox-Android is Apache 2.0 licensed; retain dependency notices before distribution. Core processing requires no network permission. Temporary files may remain in app cache after errors or cancelled saves; clear app cache as needed. No production security audit. Test with non-sensitive copies first. Extraction/reordering may not preserve forms, bookmarks or signatures. Any modification can invalidate signatures. Compression rasterizes pages and may increase size. Metadata removal is limited to document info and catalog metadata, not forensic sanitization. Watermarks are footer text, not diagonal overlays. Reader supports page navigation, not zoom/search. No OCR, Office conversion, advanced editor, dark mode or scanner yet. Image import does not correct EXIF orientation. Page selection uses comma-separated numbers. APK debug signing is not suitable for stable public releases.
